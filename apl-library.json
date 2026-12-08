@@ -1,0 +1,20 @@
+{
+  "name": "mp4upload",
+  "package": "mp4upload",
+  "version": "1.0.0",
+  "title": "مكتبة mp4upload — مكتبة mp4upload للغة APL للغة APL",
+  "description": "مكتبة mp4upload للغة APL. كلمات عربية للغة APL تلف حزمة mp4upload.",
+  "entry": "mp4upload_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mp4upload"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mp4upload"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mp4upload"
+}
