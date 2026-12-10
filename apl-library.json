@@ -3,7 +3,7 @@
  "package": "mp4upload",
  "version": "1.0.0",
  "title": "مكتبة mp4upload للغة APL",
- "description": "مكتبة mp4upload للغة APL. كلمات عربية للغة APL تلف حزمة mp4upload.",
+ "description": "توليد روابط التنزيل من mp4upload بأسماء عربية: التنزيل ونسخ الروابط.",
  "entry": "mp4upload_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
